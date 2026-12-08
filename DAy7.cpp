@@ -10,6 +10,7 @@ int c = 45; // global variable
 
 
 int main() {
+
     int a, b, c;
     cout << "Enter the value of a  " << endl;
     cin >> a;
