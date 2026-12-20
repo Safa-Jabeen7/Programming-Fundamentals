@@ -22,7 +22,7 @@ int main() {
 // 2. while loop in c++
     cout<<"While loop in c++"<<endl;
 
-    while(i<=15){
+    while(i<=10){
         cout<<i<<endl;
         i++;
     }
