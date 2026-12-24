@@ -2,7 +2,7 @@
 using namespace std;
 int main() {
     // Example of an array
-     int marks[5] = {1, 2, 3, 4, 5};
+     int marks[5] = {1, 20, 73, 14, 65};
      
     int mathMarks[3] ;
     mathMarks[0] = 25;
@@ -47,6 +47,19 @@ cout<< "These are the marks of the students using while loop: " << endl;
         cout << "The physics marks of student " << k << " is: " << physicsMarks[k] << endl;
         k++;
     } while(k < 3);
+
+    // pointers and arrays
+    int* p = marks;
+    cout << "the value of *p: " << *p << endl;
+    cout << "the value of *(p + 1): " << *(p + 1) << endl;
+    cout << "the value of *(p + 2): " << *(p + 2) << endl;
+    cout << "the value of *(p + 3): " << *(p + 3) << endl;
+    cout << "the value of *(p + 4): " << *(p + 4) << endl;
+
+    // if we use increment operator with pointer then it will point to the next element of the array same as decrement operator will point to the previous element of the array
+    cout << *(p++) << endl;
+    cout << *(++p) << endl;
+
 
     return 0;
   
